@@ -1,9 +1,9 @@
 import random
 
-n = int(input("¿Cuantos numeros quieres validar?: "))
-numeros = []
+e= int(input("Cuantos numeros quieres validar?:"))
+numeros=[]
 
-for _ in range(n):
+for _ in range(e):
     digitos = random.randint(3, 5)
     if digitos == 3:
         num = random.randint(100, 999)
@@ -12,10 +12,8 @@ for _ in range(n):
     else: 
         num = random.randint(10000, 99999)
     numeros.append(num)
-
-print("Números generados:", ', '.join(map(str, numeros)))
-print("Resultados:")
-
+print("Numeros generados:", ', '.join(map(str, numeros)))
+print("Resultados: ")
 for num in numeros: 
     suma = sum(int(d) for d in str(num))
     invertido = int(str(num)[::-1])
