@@ -1,6 +1,6 @@
 import random
 
-n = int(input("Cantidad de números a validar: "))
+n = int(input("¿Cuantos numeros quieres validar?: "))
 numeros = []
 
 for _ in range(n):
@@ -23,7 +23,6 @@ for num in numeros:
     if suma % 2 == 0 and invertido % 3 == 0: 
         print(f"{num} -> Si  (suma={suma} es par, invertido={invertido} divisible entre 3 -> Si)")
     else:
-        # Determinar cuál condición no se cumple
         suma_par = "par" if suma % 2 == 0 else "impar"
         inv_div = "divisible entre 3" if invertido % 3 == 0 else "no divisible entre 3"
         
